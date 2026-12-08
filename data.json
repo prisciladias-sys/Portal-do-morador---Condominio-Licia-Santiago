@@ -1,8 +1,8 @@
 {
   "config": {
     "nome": "Condomínio Lícia M. Santiago",
-    "atualizadoEm": "novembro de 2026",
-    "whatsappSindico": "",
+    "atualizadoEm": "dezembro de 2026",
+    "whatsappSindico": "71992611718",
     "nomeGrupoReservas": "Reservas - Quiosque",
     "linkGrupoReservas": ""
   },
@@ -15,7 +15,7 @@
       "obs": "Limpeza da piscina às segundas-feiras e aos sábados."
     },
     {
-      "nome": "Cabeça",
+      "nome": "Edilson - Cabeça",
       "funcao": "Serviço de limpeza",
       "tel": "(71) 99694-5471",
       "obs": "Trabalha às segundas, quartas e sextas, das 17h às 19h."
@@ -24,6 +24,18 @@
       "nome": "Toninho",
       "funcao": "Eletricista",
       "tel": "(71) 99634-5747",
+      "obs": ""
+    },
+    {
+      "nome": "Aldo",
+      "funcao": "Pintor",
+      "tel": "71997400145",
+      "obs": ""
+    },
+    {
+      "nome": "Daniel",
+      "funcao": "Serraleiro e Vidraceiro",
+      "tel": "7196460816",
       "obs": ""
     }
   ],
@@ -67,6 +79,11 @@
       "taxa",
       "Taxa de condomínio",
       "Casas: R$ 200,00 · Casas em construção e terrenos: R$ 170,00 · Vence todo dia 05"
+    ],
+    [
+      "agenda",
+      "Senha do wifi ",
+      "19193984"
     ]
   ],
   "regras": [
@@ -284,7 +301,7 @@
     {
       "titulo": "Cartilha de Boa Convivência",
       "desc": "Normas e regulamento interno do condomínio (3 páginas).",
-      "link": ""
+      "link": "docs/mxdzy14w-Cartilha-de-Boa-Convivencia---Condominio-Licia-M.-Santiago-1-.docx"
     },
     {
       "titulo": "Regulamento Interno",
